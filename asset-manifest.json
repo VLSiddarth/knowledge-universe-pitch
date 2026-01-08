@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/knowledge-universe-pitch/static/css/main.0b922231.css",
+    "main.js": "/knowledge-universe-pitch/static/js/main.d8081891.js",
+    "static/js/453.48873a9b.chunk.js": "/knowledge-universe-pitch/static/js/453.48873a9b.chunk.js",
+    "index.html": "/knowledge-universe-pitch/index.html",
+    "main.0b922231.css.map": "/knowledge-universe-pitch/static/css/main.0b922231.css.map",
+    "main.d8081891.js.map": "/knowledge-universe-pitch/static/js/main.d8081891.js.map",
+    "453.48873a9b.chunk.js.map": "/knowledge-universe-pitch/static/js/453.48873a9b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0b922231.css",
+    "static/js/main.d8081891.js"
+  ]
+}
