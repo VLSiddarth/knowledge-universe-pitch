@@ -593,7 +593,7 @@ const KnowledgeUniversePitchDeck = () => {
               <div className="flex flex-col md:flex-row gap-6 justify-center mb-10">
               {/* Start Free Trial → Coming Soon */}
               <button
-                onClick={() => alert("🚧 Coming Soon")}
+                onClick={() => alert("🚧 Our Servers are getting too much request in limited time!! please click Schedule Demo")}
                 className="px-10 py-4 rounded-full bg-gradient-to-r from-green-500 to-emerald-500 text-xl font-bold hover:scale-105 transition"
               >
                 Start Free Trial
