@@ -1,10 +1,10 @@
 import React, { useState } from 'react';
-import { Play, ChevronRight, CheckCircle, Zap, TrendingUp, Shield, Code, Users, DollarSign, ArrowRight, Globe, Sparkles, X } from 'lucide-react';
+import { Play, CheckCircle, Zap, TrendingUp, Shield, Code, Users, DollarSign, Globe, Sparkles, X } from 'lucide-react';
 
 const KnowledgeUniversePitchDeck = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [showVideo, setShowVideo] = useState(false);
-  const [selectedTier, setSelectedTier] = useState(null);
+  const [, setSelectedTier] = useState(null);
 
   const slides = [
     // Slide 0: Hero
@@ -265,11 +265,12 @@ const KnowledgeUniversePitchDeck = () => {
             </button>
             <div className="relative" style={{ paddingBottom: '56.25%' }}>
               <iframe
-                className="absolute inset-0 w-full h-full rounded-lg"
                 src="https://drive.google.com/file/d/1s3CgcqMrjRv15foPZBjaqc2m-ZC-LTK4/preview"
+                title="Knowledge Universe demo video"
                 allow="autoplay"
                 allowFullScreen
               />
+
             </div>
           </div>
         </div>
